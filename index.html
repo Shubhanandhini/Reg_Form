@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form id="registrationForm" method="post">
+  <fieldset>
+    <legend>Student Registration Form</legend>
+    <label>First Name</label>
+    <input type="text" name="firstname" required placeholder="Enter your first name">
+    <label>Last Name</label>
+    <input type="text" name="lastname" placeholder="Enter your last name">
+    <label>Registration Number</label>
+    <input type="number" name="regno" required placeholder="Enter your register number">
+    <label>Roll Number</label>
+    <input type="number" name="roll" required placeholder="Enter your roll number">
+    <label>College Name</label>
+    <input type="text" name="college" placeholder="Enter your college name">
+    <label>College Code</label>
+    <input type="number" name="code" required placeholder="Enter your college code">
+    <label>Email</label>
+    <input type="email" name="email" required placeholder="Enter your email">
+    <label>Password (8 characters only)</label>
+    <input type="password" name="password" pattern="[A-Za-z0-9]{8}" required>
+    <label>Date of Birth</label>
+    <input type="date" name="dob" required>
+    <label>Gender</label><br>
+    <input type="radio" name="gender" value="Male" required> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <br>
+    <label>Department</label>
+    <select name="dept" required>
+      <option value="">Select Department</option>
+      <option>CSE</option>
+      <option>AI&DS</option>
+      <option>IT</option>
+      <option>EEE</option>
+      <option>MECH</option>
+      <option>ECE</option>
+    </select><br>
+    <label>Year</label><br>
+    <select name="year" required>
+      <option value="">Select Year</option>
+      <option>1st Year</option>
+      <option>2nd Year</option>
+      <option>3rd Year</option>
+      <option>4th Year</option>
+    </select>
+    <label>Passed Out Year</label>
+    <input type="number" name="passed" required placeholder="Enter passed out year">
+    <label>Additional Course</label>
+    <select name="course" required>
+      <option value="">Select Course</option>
+      <option>Web Development</option>
+      <option>Data Science</option>
+      <option>Data Analytics</option>
+      <option>DevOps</option>
+      <option>AWS</option>
+      <option>Cloud Computing</option>
+      <option>Cyber Security</option>
+    </select>
+    <label>Mother Name</label>
+    <input type="text" name="mother" placeholder="Enter mother name">
+    <label>Father Name</label>
+    <input type="text" name="father" placeholder="Enter father name">
+    <label>Student Mobile Number</label>
+    <input type="tel" name="mobile" pattern="[0-9]{10}" required placeholder="Enter 10-digit mobile number">
+    <label>WhatsApp Number</label>
+    <input type="tel" name="whatsapp" pattern="[0-9]{10}" required placeholder="Enter 10-digit WhatsApp number">
+    <label>Aadhar Number</label>
+    <input type="text" name="aadhar" pattern="[0-9]{12}" required placeholder="Enter 12-digit Aadhar number">
+    <label>Blood Group</label>
+    <input type="text" name="blood" placeholder="Enter blood group">
+    <label>Address</label>
+    <textarea name="address" rows="3"></textarea>
+    <label>Are you First Graduate?</label><br>
+    <input type="radio" name="graduate" value="Yes" required> Yes
+    <input type="radio" name="graduate" value="No"> No
+    <br>
+    <input type="checkbox" checked readonly> I'm not a robot
+    <br>
+    <input type="submit" value="Submit">
+  </fieldset>
+</form>
+<script src="script.js"></script>
+</body>
+</html>
